@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>강아지 예방접종 스케줄 계산기 — 생년월일로 접종일 자동 계산</title>
+  <meta name="description" content="강아지 생년월일만 넣으면 종합백신·코로나장염·켄넬코프·광견병·심장사상충의 접종 예정일과 D-day를 한눈에 보여줍니다. 병원 상담 전 참고용 일정표입니다.">
+  <link rel="canonical" href="https://__DOMAIN__/vaccination/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="강아지 예방접종 스케줄 계산기 — 생년월일로 접종일 자동 계산">
+  <meta property="og:description" content="생년월일만 넣으면 백신별 접종 예정일과 D-day를 계산합니다.">
+  <meta property="og:image" content="https://__DOMAIN__/assets/img/og-image.png">
+  <meta property="og:url" content="https://__DOMAIN__/vaccination/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "강아지 예방접종 스케줄 계산기",
+    "url": "https://__DOMAIN__/vaccination/",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "All",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+    "description": "강아지 생년월일로 백신별 접종 예정일과 D-day를 계산하는 무료 도구"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://__DOMAIN__/" },
+      { "@type": "ListItem", "position": 2, "name": "예방접종 스케줄 계산기", "item": "https://__DOMAIN__/vaccination/" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "종합백신은 왜 4차 병원, 5차 병원이 다른가요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "국내에는 국가가 정한 통일된 강아지 표준 접종표가 없어(사람의 국가필수예방접종과 다름) 병원·백신 제조사마다 권장 프로토콜이 조금씩 다릅니다. 이 계산기는 생후 6주부터 2주 간격 5차(14주 완료)를 기준으로 표시하며, 실제 차수는 담당 수의사와 상담해 확정해야 합니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "광견병 접종은 꼭 해야 하나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "네, 광견병은 법정 의무접종입니다. 생후 3개월(12주) 이상부터 접종하며, 3개월 미만에 첫 접종을 했다면 12개월 뒤 반드시 2차 접종이 필요합니다. 이후 매년 1회 재접종합니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "심장사상충 예방은 꼭 매달 해야 하나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "심장사상충은 모기를 통해 감염되므로 예방약은 매월 1회 투여가 원칙입니다. 자료에 따라 3~11월만 하거나 연중 상시 투여를 권장하는 의견이 갈리므로, 지역과 계절 특성을 고려해 담당 수의사와 상의하는 것이 좋습니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "기본 접종을 다 마치면 그다음은 신경 안 써도 되나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 기본 접종 완료 1년 뒤 모든 백신의 부스터(추가) 접종이 필요하고, 이후 종합백신과 광견병은 매년 1회 재접종이 권장됩니다. 7세 이상 노령견은 항체가 검사로 재접종 필요 여부를 판단하기도 합니다." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="/">댕댕 노트</a>
+      <nav class="gnb" aria-label="주요 메뉴">
+        <ul>
+          <li><a href="/">성견체중</a></li>
+          <li><a href="/vaccination/" aria-current="page">예방접종</a></li>
+          <li><a href="/diet/">다이어트</a></li>
+          <li><a href="/senior-checkup/">노령견검진</a></li>
+          <li><a href="/about/">소개</a></li>
+          <li><a href="/contact/">문의</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <div class="container-wide page-head">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <ol><li><a href="/">홈</a></li><li>예방접종 스케줄 계산기</li></ol>
+        </nav>
+        <h1>강아지 예방접종 스케줄 계산기</h1>
+        <p class="last-updated">최종 수정: 2026년 7월 10일 · 국내 동물병원 안내·농림축산검역본부 기준</p>
+
+        <div class="tldr-box">
+          <p><strong>요약:</strong> 생년월일만 입력하면 종합백신(5차)·코로나장염(2차)·켄넬코프(2차)·광견병(법정 의무)·심장사상충 예방의 <strong>접종 예정일과 D-day를 한 번에</strong> 계산합니다. 병원마다 1~2주 편차가 있는 참고용 일정표이며, 실제 접종은 반드시 수의사와 상담해 결정하세요.</p>
+        </div>
+      </div>
+
+      <div class="container-wide">
+        <section id="calculator" aria-labelledby="calc-heading">
+          <h2 id="calc-heading" style="margin-top:0">지금 바로 계산해보기</h2>
+          <div class="calc-layout">
+          <form id="calc-form" class="calc-card" data-calc="vaccination" novalidate>
+            <div class="field">
+              <label for="birth">강아지 생년월일 <span class="req" aria-hidden="true">*</span></label>
+              <input type="date" id="birth" name="birth" aria-describedby="birth-help" required>
+              <span id="birth-help" class="help-text">정확한 생일을 모르면 데려온 날 기준 추정 생일을 입력하세요</span>
+              <span class="error-text" role="alert"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">접종 일정 계산하기</button>
+          </form>
+
+          <div id="result" class="result-card" aria-live="polite">
+            <span class="result-warning" style="display:none"></span>
+            <p class="result-label">다음 접종까지</p>
+            <p class="result-main" id="r-main">생년월일을 입력하세요</p>
+            <p class="result-context" id="r-context">생년월일을 넣고 "접종 일정 계산하기"를 누르면 전체 일정이 표시됩니다.</p>
+            <hr>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>백신</th><th>차수</th><th class="num">예정일</th><th class="num">D-day</th></tr>
+                </thead>
+                <tbody id="vaccine-rows"></tbody>
+              </table>
+            </div>
+            <p class="result-assumption">가정: 종합백신 생후 6주 시작·2주 간격 5차(14주 완료) · 코로나장염 8주 시작 2차 · 켄넬코프 10주 시작 2차 · 광견병 12주 1회(법정 의무, 매년 재접종) · 심장사상충 12주부터 매월 1회. 병원·백신 제조사에 따라 1~2주 편차가 있으며, 이 결과는 참고용입니다.</p>
+            <div class="result-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="btn-share">결과 링크 복사</button>
+              <button type="button" class="btn btn-outline btn-sm" id="btn-copy">내역 복사</button>
+            </div>
+            <p class="print-meta">댕댕 노트 · https://__DOMAIN__/vaccination/ · 참고용 접종 일정</p>
+          </div>
+          </div>
+        </section>
+
+        <nav class="related" aria-label="관련 계산기">
+          <h2>이어서 확인해보세요</h2>
+          <ul>
+            <li><a href="/"><strong>성견 체중 계산기</strong><span>지금 체중으로 다 컸을 때 몸무게를 예측합니다</span></a></li>
+            <li><a href="/senior-checkup/"><strong>노령견 진입시기 계산기</strong><span>나이가 들면 검진 주기도 달라집니다</span></a></li>
+            <li><a href="/diet/"><strong>다이어트 목표체중 계산기</strong><span>접종 후 체중 변화도 함께 관리하세요</span></a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="container">
+        <section id="formula">
+          <h2>예방접종 일정은 어떻게 짜나요?</h2>
+          <p>강아지는 생후 6~8주까지는 어미에게서 받은 모체이행항체가 남아 있어 백신 효과가 떨어질 수 있습니다. 그래서 대부분의 접종 프로토콜은 6주 전후부터 시작해 2주 간격으로 여러 차례 나눠 접종하며, 항체가 완전히 형성될 때까지 반복합니다.</p>
+          <p>종합백신(DHPPL)은 홍역·파보 등 치명적인 전염병을 예방하는 핵심 백신으로, 생후 6주부터 2주 간격 5차(14주 완료)가 국내 동물병원 안내 자료 기준입니다. 다만 자료에 따라 4차(14주 완료)로 안내하는 곳도 있어, 정확한 차수는 방문할 병원에서 확인하는 것이 가장 정확합니다.</p>
+          <p>코로나장염·켄넬코프는 종합백신보다 다소 늦은 8~12주 사이에 시작해 각각 2차씩 접종합니다. 광견병은 유일하게 법으로 정해진 의무 접종으로, 생후 3개월(12주) 이상부터 1회 접종하고 이후 매년 재접종합니다. 3개월 미만에 접종했다면 12개월 뒤 반드시 2차를 맞아야 합니다.</p>
+          <p>심장사상충 예방은 백신이 아니라 매월 먹이는 예방약입니다. 모기가 매개체이므로 모기가 활동하는 계절에는 반드시, 겨울에도 예방을 이어가라고 권장하는 병원이 많습니다.</p>
+          <p>기본 접종을 모두 마친 뒤 1년이 지나면 모든 백신을 한 번에 다시 맞는 "1차 부스터"를 진행하고, 이후 종합백신과 광견병은 매년 재접종이 표준입니다. 7세 이상 노령견은 매번 재접종하는 대신 항체가 검사로 필요 여부를 판단하는 경우도 있습니다.</p>
+        </section>
+
+        <section id="faq">
+          <h2>자주 묻는 질문</h2>
+          <details>
+            <summary>종합백신은 왜 4차 병원, 5차 병원이 다른가요?</summary>
+            <div class="details-body"><p>국내에는 국가가 정한 통일된 강아지 표준 접종표가 없어(사람의 국가필수예방접종과 다름) 병원·백신 제조사마다 권장 프로토콜이 조금씩 다릅니다. 이 계산기는 생후 6주부터 2주 간격 5차(14주 완료)를 기준으로 표시하며, 실제 차수는 담당 수의사와 상담해 확정해야 합니다.</p></div>
+          </details>
+          <details>
+            <summary>광견병 접종은 꼭 해야 하나요?</summary>
+            <div class="details-body"><p>네, 광견병은 법정 의무접종입니다. 생후 3개월(12주) 이상부터 접종하며, 3개월 미만에 첫 접종을 했다면 12개월 뒤 반드시 2차 접종이 필요합니다. 이후 매년 1회 재접종합니다.</p></div>
+          </details>
+          <details>
+            <summary>심장사상충 예방은 꼭 매달 해야 하나요?</summary>
+            <div class="details-body"><p>심장사상충은 모기를 통해 감염되므로 예방약은 매월 1회 투여가 원칙입니다. 자료에 따라 3~11월만 하거나 연중 상시 투여를 권장하는 의견이 갈리므로, 지역과 계절 특성을 고려해 담당 수의사와 상의하는 것이 좋습니다.</p></div>
+          </details>
+          <details>
+            <summary>기본 접종을 다 마치면 그다음은 신경 안 써도 되나요?</summary>
+            <div class="details-body"><p>아닙니다. 기본 접종 완료 1년 뒤 모든 백신의 부스터(추가) 접종이 필요하고, 이후 종합백신과 광견병은 매년 1회 재접종이 권장됩니다. 7세 이상 노령견은 항체가 검사로 재접종 필요 여부를 판단하기도 합니다.</p></div>
+          </details>
+        </section>
+
+        <section id="references">
+          <h2>참고 자료·출처</h2>
+          <p>이 계산기의 일정은 아래 자료를 근거로 하되, 병원·제조사마다 편차가 있어 반드시 담당 수의사와 상담 후 확정하시기 바랍니다.</p>
+          <ul>
+            <li><a href="https://www.qia.go.kr/animal/prevent/ani_rabies_prev.jsp" target="_blank" rel="noopener">농림축산검역본부 — 광견병 예방접종 안내</a> — 법정 의무접종, 3개월령 기준·매년 재접종</li>
+            <li><a href="https://mungmap.co.kr/guide/puppy-vaccination-schedule" target="_blank" rel="noopener">멍냅지도 — 강아지 예방접종 스케줄 가이드</a> — 백신별 시작 주령·간격·1년 후 부스터</li>
+            <li><a href="https://www.namc.co.kr/bbs/board.php?bo_table=namc_faq&wr_id=26" target="_blank" rel="noopener">N동물의료센터 — 예방접종 안내</a> — 종합백신 6~14주 2주 간격 접종 사례</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="cols">
+      <div>
+        <h3>댕댕 노트</h3>
+        <p>강아지 성장·건강 관련 계산을 수의학 자료와 성장차트 기준으로 계산하고, 근거 출처와 함께 설명하는 사이트입니다.</p>
+        <p class="disclaimer">이 사이트의 모든 계산 결과는 참고용이며, 수의사의 진단·처방을 대체하지 않습니다. 반려견의 건강 상태가 걱정된다면 반드시 동물병원에 방문해 주세요.</p>
+      </div>
+      <div>
+        <h3>계산기</h3>
+        <ul>
+          <li><a href="/">성견 체중 계산기</a></li>
+          <li><a href="/vaccination/">예방접종 스케줄 계산기</a></li>
+          <li><a href="/diet/">다이어트 목표체중 계산기</a></li>
+          <li><a href="/senior-checkup/">노령견 진입시기 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>사이트 정보</h3>
+        <ul>
+          <li><a href="/about/">소개</a></li>
+          <li><a href="/contact/">문의</a></li>
+          <li><a href="/privacy/">개인정보처리방침</a></li>
+          <li><a href="/terms/">이용약관</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/rates.js" defer></script>
+  <script src="/assets/js/calc-core.js" defer></script>
+  <script src="/assets/js/calculator.js" defer></script>
+</body>
+</html>

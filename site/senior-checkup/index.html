@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>강아지 노령견 진입시기·건강검진 주기 계산기</title>
+  <meta name="description" content="강아지 나이와 크기 카테고리를 넣으면 시니어(노령견) 전환 예상 시기와 권장 건강검진 주기를 계산합니다. AAHA 가이드라인과 국내 수의학 자료를 기준으로 합니다.">
+  <link rel="canonical" href="https://__DOMAIN__/senior-checkup/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="강아지 노령견 진입시기·건강검진 주기 계산기">
+  <meta property="og:description" content="나이·크기로 시니어 전환 시기와 권장 검진 주기를 계산합니다.">
+  <meta property="og:image" content="https://__DOMAIN__/assets/img/og-image.png">
+  <meta property="og:url" content="https://__DOMAIN__/senior-checkup/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "강아지 노령견 진입시기 계산기",
+    "url": "https://__DOMAIN__/senior-checkup/",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "All",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+    "description": "강아지 나이·크기로 시니어 전환 시기와 권장 건강검진 주기를 계산하는 무료 도구"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://__DOMAIN__/" },
+      { "@type": "ListItem", "position": 2, "name": "노령견 진입시기 계산기", "item": "https://__DOMAIN__/senior-checkup/" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "왜 대형견이 소형견보다 더 일찍 노령견이 되나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "대형견은 세포 분열과 성장 속도가 빨라 노화도 상대적으로 빨리 진행된다는 것이 수의학계의 일반적 설명입니다. 소형견이 15년 이상 사는 경우가 흔한 반면 초대형견은 평균 수명이 8~10년 안팎으로 짧은 것도 같은 맥락입니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "이 계산기의 시니어 전환 나이는 절대적인 기준인가요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. AAHA(미국동물병원협회)는 시니어 시기를 '예상 수명의 마지막 25%'로 정의할 뿐 크기별 고정 나이표를 공식적으로 제공하지 않습니다. 이 계산기의 수치는 국내 수의학 자료를 참고한 통용 기준값이며, 견종·개체 건강 상태에 따라 실제 노화 속도는 다를 수 있습니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "시니어 진입 후에는 무엇을 더 검사하나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "일반 혈액검사·소변검사 외에 간·신장 기능, 심장, 관절, 치아 상태까지 폭넓게 확인하는 것이 권장됩니다. 특히 대형견은 관절·정형외과 관련 검진의 중요도가 더 높다고 안내됩니다." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="/">댕댕 노트</a>
+      <nav class="gnb" aria-label="주요 메뉴">
+        <ul>
+          <li><a href="/">성견체중</a></li>
+          <li><a href="/vaccination/">예방접종</a></li>
+          <li><a href="/diet/">다이어트</a></li>
+          <li><a href="/senior-checkup/" aria-current="page">노령견검진</a></li>
+          <li><a href="/about/">소개</a></li>
+          <li><a href="/contact/">문의</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <div class="container-wide page-head">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <ol><li><a href="/">홈</a></li><li>노령견 진입시기 계산기</li></ol>
+        </nav>
+        <h1>강아지 노령견 진입시기·건강검진 주기 계산기</h1>
+        <p class="last-updated">최종 수정: 2026년 7월 10일 · AAHA 가이드라인·국내 수의학 자료 기준</p>
+
+        <div class="tldr-box">
+          <p><strong>요약:</strong> 강아지는 크기가 클수록 <strong>더 이르게 노령견(시니어)에 접어듭니다</strong>. 소형견은 7세 전후, 대형견은 5~6세 전후가 통용 기준입니다. 시니어 진입 후에는 건강검진을 연 1회에서 <strong>6~12개월마다</strong>로 늘리는 것이 AAHA 가이드라인 권고입니다.</p>
+        </div>
+      </div>
+
+      <div class="container-wide">
+        <section id="calculator" aria-labelledby="calc-heading">
+          <h2 id="calc-heading" style="margin-top:0">지금 바로 계산해보기</h2>
+          <div class="calc-layout">
+          <form id="calc-form" class="calc-card" data-calc="senior-checkup" data-auto="true" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="ageYears">현재 나이 — 년 <span class="req" aria-hidden="true">*</span></label>
+                <input type="number" id="ageYears" name="ageYears" inputmode="numeric" value="5"
+                       min="0" max="25" step="1" data-min="0" data-max="25" required>
+                <span class="error-text" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="ageMonthsRem">현재 나이 — 개월</label>
+                <input type="number" id="ageMonthsRem" name="ageMonthsRem" inputmode="numeric" value="0"
+                       min="0" max="11" step="1" data-min="0" data-max="11">
+                <span class="error-text" role="alert"></span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="size">크기 카테고리</label>
+              <select id="size" name="size" aria-describedby="size-help">
+                <option value="small">소형견(성견 10kg 미만)</option>
+                <option value="medium">중형견(성견 10~25kg)</option>
+                <option value="large" selected>대형견(성견 25~45kg)</option>
+                <option value="giant">초대형견(성견 45kg 이상)</option>
+              </select>
+              <span id="size-help" class="help-text">성견 기준 체중 카테고리</span>
+            </div>
+          </form>
+
+          <div id="result" class="result-card" aria-live="polite">
+            <span class="result-warning" style="display:none"></span>
+            <p class="result-label">시니어 전환까지 (예시: 5세·대형견)</p>
+            <p class="result-main" id="r-main">6개월 남음</p>
+            <p class="result-context" id="r-context">대형견(성견 25~45kg) 기준 시니어 전환 나이는 5.5세 전후입니다. 지금은 성견기이므로 건강검진은 연 1회(12개월)가 기준입니다.</p>
+            <hr>
+            <div class="table-wrap">
+              <table>
+                <tbody>
+                  <tr><td>현재 나이</td><td class="num" id="d-current">5세</td></tr>
+                  <tr><td>시니어 전환 기준 나이</td><td class="num" id="d-seniorAge">5.5세 전후</td></tr>
+                  <tr class="total-row"><td>권장 건강검진 주기</td><td class="num" id="d-checkup">연 1회(12개월)</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="result-assumption">가정: 시니어 전환 나이는 국내 수의학 자료(소형 7세·대형 5~6세 확인) 기준 중형·초대형 보간값 · 검진주기는 AAHA 2019 가이드라인(성견 연 1회, 시니어 6~12개월마다) 기준. AAHA는 크기별 고정 나이표를 공식 제공하지 않으며, 이 결과는 참고용입니다.</p>
+            <div class="result-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="btn-share">결과 링크 복사</button>
+              <button type="button" class="btn btn-outline btn-sm" id="btn-copy">내역 복사</button>
+            </div>
+            <p class="print-meta">댕댕 노트 · https://__DOMAIN__/senior-checkup/ · AAHA 가이드라인 기준</p>
+          </div>
+          </div>
+        </section>
+
+        <nav class="related" aria-label="관련 계산기">
+          <h2>이어서 확인해보세요</h2>
+          <ul>
+            <li><a href="/diet/"><strong>다이어트 목표체중 계산기</strong><span>노령기에 접어들면 체중 관리가 더 중요해집니다</span></a></li>
+            <li><a href="/vaccination/"><strong>예방접종 스케줄 계산기</strong><span>노령견도 매년 재접종 스케줄을 챙겨야 합니다</span></a></li>
+            <li><a href="/"><strong>성견 체중 계산기</strong><span>아직 성장기인 강아지라면 이 계산기를 먼저 확인하세요</span></a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="container">
+        <section id="formula">
+          <h2>시니어 전환 시기와 검진 주기는 어떻게 정해지나요?</h2>
+          <p>강아지의 노화 속도는 사람과 반대로 몸집이 클수록 빠릅니다. 대형견·초대형견은 세포 분열과 성장이 빠른 만큼 노화도 앞당겨지는 경향이 있어, 평균 수명 자체가 소형견보다 짧습니다. 그래서 "시니어(노령견)"로 분류하는 나이도 크기에 따라 다르게 잡습니다.</p>
+          <p>다만 이 지점에서 정직하게 밝혀야 할 부분이 있습니다. AAHA(미국동물병원협회)의 공식 가이드라인은 시니어 시기를 "예상 수명의 마지막 25%부터"라는 상대적 개념으로만 정의하고, 인터넷에 흔히 도는 "소형 10세·중형 9세·대형 7세·초대형 6세" 같은 표는 AAHA 원문에서 확인되지 않습니다.</p>
+          <p>대신 국내 수의학 정보 사이트(mypetlife.co.kr)에서 직접 확인한 자료에는 "소형견은 7세부터 노령견", "대형견은 5~6세부터 신체적 노화 시작"이라는 문장이 있습니다. 이 계산기는 이 국내 확인 자료를 기준점으로 삼고, 중형견과 초대형견은 소형·대형 사이·바깥으로 자연스럽게 보간한 참고값을 씁니다.</p>
+          <p>검진 주기는 상대적으로 근거가 명확합니다. AAHA 2019 가이드라인 표는 성견기(mature adult)를 연 1회, 시니어기를 "Every 6-12 mo"(6~12개월마다)로 명시합니다. 국내 자료도 "7세 이후에는 6개월~1년에 한 번 종합 건강검진"이라고 안내해 같은 방향입니다.</p>
+          <p>비유하자면 자동차 정기점검과 비슷합니다. 신차일 때는 1년에 한 번이면 충분하지만, 주행거리가 쌓이고 부품이 노후화될수록 점검 주기를 절반으로 줄이는 것과 같은 원리입니다. 시니어 진입 후에는 혈액검사·간·신장 기능·관절·치아까지 검사 항목도 함께 넓히는 것이 권장됩니다.</p>
+        </section>
+
+        <section id="faq">
+          <h2>자주 묻는 질문</h2>
+          <details>
+            <summary>왜 대형견이 소형견보다 더 일찍 노령견이 되나요?</summary>
+            <div class="details-body"><p>대형견은 세포 분열과 성장 속도가 빨라 노화도 상대적으로 빨리 진행된다는 것이 수의학계의 일반적 설명입니다. 소형견이 15년 이상 사는 경우가 흔한 반면 초대형견은 평균 수명이 8~10년 안팎으로 짧은 것도 같은 맥락입니다.</p></div>
+          </details>
+          <details>
+            <summary>이 계산기의 시니어 전환 나이는 절대적인 기준인가요?</summary>
+            <div class="details-body"><p>아닙니다. AAHA(미국동물병원협회)는 시니어 시기를 '예상 수명의 마지막 25%'로 정의할 뿐 크기별 고정 나이표를 공식적으로 제공하지 않습니다. 이 계산기의 수치는 국내 수의학 자료를 참고한 통용 기준값이며, 견종·개체 건강 상태에 따라 실제 노화 속도는 다를 수 있습니다.</p></div>
+          </details>
+          <details>
+            <summary>시니어 진입 후에는 무엇을 더 검사하나요?</summary>
+            <div class="details-body"><p>일반 혈액검사·소변검사 외에 간·신장 기능, 심장, 관절, 치아 상태까지 폭넓게 확인하는 것이 권장됩니다. 특히 대형견은 관절·정형외과 관련 검진의 중요도가 더 높다고 안내됩니다.</p></div>
+          </details>
+        </section>
+
+        <section id="references">
+          <h2>참고 자료·출처</h2>
+          <p>이 계산기의 기준값은 아래 자료를 근거로 하며, AAHA가 크기별 고정 나이를 공식 제공하지 않는다는 한계를 함께 밝힙니다.</p>
+          <ul>
+            <li><a href="https://www.aaha.org/wp-content/uploads/globalassets/02-guidelines/canine-life-stage-2019/2019-aaha-canine-life-stage-guidelines-final.pdf" target="_blank" rel="noopener">AAHA — 2019 Canine Life Stage Guidelines(원문 PDF)</a> — 성견 연 1회·시니어 6~12개월마다 검진 기준</li>
+            <li><a href="https://www.aaha.org/wp-content/uploads/globalassets/02-guidelines/2023-aaha-senior-care-guidelines-for-dogs-and-cats/resources/2023-aaha-senior-care-guidelines-for-dogs-and-cats.pdf" target="_blank" rel="noopener">AAHA — 2023 Senior Care Guidelines for Dogs and Cats(원문 PDF)</a></li>
+            <li><a href="https://mypetlife.co.kr/153457/" target="_blank" rel="noopener">마이펫라이프 — 강아지 노령견 시기와 관리법</a> — 소형 7세·대형 5~6세 국내 기준 확인</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="cols">
+      <div>
+        <h3>댕댕 노트</h3>
+        <p>강아지 성장·건강 관련 계산을 수의학 자료와 성장차트 기준으로 계산하고, 근거 출처와 함께 설명하는 사이트입니다.</p>
+        <p class="disclaimer">이 사이트의 모든 계산 결과는 참고용이며, 수의사의 진단·처방을 대체하지 않습니다. 반려견의 건강 상태가 걱정된다면 반드시 동물병원에 방문해 주세요.</p>
+      </div>
+      <div>
+        <h3>계산기</h3>
+        <ul>
+          <li><a href="/">성견 체중 계산기</a></li>
+          <li><a href="/vaccination/">예방접종 스케줄 계산기</a></li>
+          <li><a href="/diet/">다이어트 목표체중 계산기</a></li>
+          <li><a href="/senior-checkup/">노령견 진입시기 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>사이트 정보</h3>
+        <ul>
+          <li><a href="/about/">소개</a></li>
+          <li><a href="/contact/">문의</a></li>
+          <li><a href="/privacy/">개인정보처리방침</a></li>
+          <li><a href="/terms/">이용약관</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/rates.js" defer></script>
+  <script src="/assets/js/calc-core.js" defer></script>
+  <script src="/assets/js/calculator.js" defer></script>
+</body>
+</html>

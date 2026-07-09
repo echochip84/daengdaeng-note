@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>문의 — 댕댕노트</title>
+  <meta name="description" content="계산 결과 오류 제보, 새 계산기 제안을 비롯한 일반적인 문의를 받습니다.">
+  <link rel="canonical" href="https://__DOMAIN__/contact/">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="/">댕댕 노트</a>
+      <nav class="gnb" aria-label="주요 메뉴">
+        <ul>
+          <li><a href="/">성견체중</a></li>
+          <li><a href="/vaccination/">예방접종</a></li>
+          <li><a href="/diet/">다이어트</a></li>
+          <li><a href="/senior-checkup/">노령견검진</a></li>
+          <li><a href="/about/">소개</a></li>
+          <li><a href="/contact/" aria-current="page">문의</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <article>
+        <h1>문의하기</h1>
+        <p class="last-updated">최종 수정: 2026년 7월 10일</p>
+        <p>계산 결과의 오류 제보, 새 계산기 제안을 비롯한 일반적인 문의를 받습니다.</p>
+
+        <form class="calc-card" action="https://formsubmit.co/echochip@naver.com" method="POST">
+          <input type="hidden" name="_subject" value="[댕댕노트] 문의">
+          <input type="hidden" name="_template" value="table">
+          <div class="field">
+            <label for="email">답변받을 이메일 <span class="req" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" class="input-tall" required aria-describedby="email-help">
+            <span id="email-help" class="help-text">답변 발송에만 사용하고 6개월 내 파기합니다 (개인정보처리방침 6항)</span>
+          </div>
+          <div class="field">
+            <label for="message">문의 내용 <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="7" required></textarea>
+            <span class="help-text">오류 제보라면 어느 계산기에서 어떤 값을 넣었는지 함께 적어주시면 빠르게 확인할 수 있습니다</span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg">문의 보내기</button>
+        </form>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="cols">
+      <div>
+        <h3>댕댕 노트</h3>
+        <p>강아지 성장·건강 관련 계산을 수의학 자료와 성장차트 기준으로 계산하고, 근거 출처와 함께 설명하는 사이트입니다.</p>
+        <p class="disclaimer">이 사이트의 모든 계산 결과는 참고용이며, 수의사의 진단·처방을 대체하지 않습니다. 반려견의 건강 상태가 걱정된다면 반드시 동물병원에 방문해 주세요.</p>
+      </div>
+      <div>
+        <h3>계산기</h3>
+        <ul>
+          <li><a href="/">성견 체중 계산기</a></li>
+          <li><a href="/vaccination/">예방접종 스케줄 계산기</a></li>
+          <li><a href="/diet/">다이어트 목표체중 계산기</a></li>
+          <li><a href="/senior-checkup/">노령견 진입시기 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>사이트 정보</h3>
+        <ul>
+          <li><a href="/about/">소개</a></li>
+          <li><a href="/contact/">문의</a></li>
+          <li><a href="/privacy/">개인정보처리방침</a></li>
+          <li><a href="/terms/">이용약관</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>강아지 다이어트 목표체중 계산기 — BCS로 감량기간까지</title>
+  <meta name="description" content="현재 체중과 BCS(신체충실지수 1~9)만 넣으면 목표체중과 안전한 감량 소요기간을 계산합니다. WSAVA 기준과 수의학 논문의 권장 감량속도를 반영했습니다.">
+  <link rel="canonical" href="https://__DOMAIN__/diet/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="강아지 다이어트 목표체중 계산기 — BCS로 감량기간까지">
+  <meta property="og:description" content="BCS 입력만으로 목표체중과 안전한 감량 소요기간을 계산합니다.">
+  <meta property="og:image" content="https://__DOMAIN__/assets/img/og-image.png">
+  <meta property="og:url" content="https://__DOMAIN__/diet/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "강아지 다이어트 목표체중 계산기",
+    "url": "https://__DOMAIN__/diet/",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "All",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+    "description": "BCS(신체충실지수)로 강아지의 목표체중과 안전한 감량 소요기간을 계산하는 무료 도구"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://__DOMAIN__/" },
+      { "@type": "ListItem", "position": 2, "name": "다이어트 목표체중 계산기", "item": "https://__DOMAIN__/diet/" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "BCS는 어떻게 확인하나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "갈비뼈를 손으로 눌러봤을 때 쉽게 만져지는지, 위에서 봤을 때 허리선이 잘록하게 들어가는지로 대략 가늠할 수 있습니다. 정확한 BCS는 동물병원에서 체형을 직접 만져보고 판정받는 것이 가장 정확합니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "빠르게 감량 상한과 천천히 감량 하한, 어느 쪽을 따라야 하나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "특별한 이유가 없다면 느린 쪽(제시된 기간 범위의 긴 쪽) 페이스를 권장합니다. 너무 빠른 감량은 근손실이나 간 지방증 같은 부작용 위험이 있어, 수의학 자료들도 보수적인 속도를 우선 권장합니다." }
+      },
+      {
+        "@type": "Question",
+        "name": "목표체중에 도달했는데 다시 살이 찌면 어떻게 하나요?",
+        "acceptedAnswer": { "@type": "Answer", "text": "감량 후 유지기에는 사료량을 감량기보다 소폭 늘리되 정기적으로 체중을 재고 BCS를 확인하는 것이 중요합니다. 요요가 반복된다면 사료 종류나 간식 급여 습관을 동물병원과 함께 점검해 보세요." }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="/">댕댕 노트</a>
+      <nav class="gnb" aria-label="주요 메뉴">
+        <ul>
+          <li><a href="/">성견체중</a></li>
+          <li><a href="/vaccination/">예방접종</a></li>
+          <li><a href="/diet/" aria-current="page">다이어트</a></li>
+          <li><a href="/senior-checkup/">노령견검진</a></li>
+          <li><a href="/about/">소개</a></li>
+          <li><a href="/contact/">문의</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <div class="container-wide page-head">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <ol><li><a href="/">홈</a></li><li>다이어트 목표체중 계산기</li></ol>
+        </nav>
+        <h1>강아지 다이어트 목표체중 계산기</h1>
+        <p class="last-updated">최종 수정: 2026년 7월 10일 · WSAVA BCS 기준·PetMD 공식</p>
+
+        <div class="tldr-box">
+          <p><strong>요약:</strong> 현재 체중과 BCS(9점 척도)를 넣으면 <strong>목표체중과 안전한 감량 소요기간(주당 0.5~2.0%)</strong>을 계산합니다. BCS는 갈비뼈 촉지·허리선 확인으로 대략 가늠할 수 있으며, 정확한 판정은 동물병원에서 받는 것이 가장 좋습니다.</p>
+        </div>
+      </div>
+
+      <div class="container-wide">
+        <section id="calculator" aria-labelledby="calc-heading">
+          <h2 id="calc-heading" style="margin-top:0">지금 바로 계산해보기</h2>
+          <div class="calc-layout">
+          <form id="calc-form" class="calc-card" data-calc="diet" data-auto="true" novalidate>
+            <div class="field">
+              <label for="weight">현재 체중 <span class="req" aria-hidden="true">*</span></label>
+              <div class="input-wrap">
+                <input type="text" id="weight" name="weight" inputmode="decimal" value="12"
+                       data-min="0.5" data-max="90" aria-describedby="weight-help" required>
+                <span class="suffix">kg</span>
+              </div>
+              <span id="weight-help" class="help-text">최근 잰 체중</span>
+              <span class="error-text" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="bcs">BCS(신체충실지수)</label>
+              <select id="bcs" name="bcs" aria-describedby="bcs-help">
+                <option value="1">1 — 매우 마름(갈비뼈·뼈 돌출부가 멀리서도 보임)</option>
+                <option value="2">2 — 마름(갈비뼈 쉽게 보임)</option>
+                <option value="3">3 — 다소 마름(갈비뼈 쉽게 촉지, 허리선 뚜렷)</option>
+                <option value="4">4 — 살짝 슬림(갈비뼈 쉽게 촉지, 지방 최소)</option>
+                <option value="5">5 — 이상적(갈비뼈 촉지, 허리선 관찰됨)</option>
+                <option value="6">6 — 살짝 통통(갈비뼈에 지방층, 허리선 희미)</option>
+                <option value="7" selected>7 — 과체중(갈비뼈 촉지 어려움, 허리선 거의 없음)</option>
+                <option value="8">8 — 비만(강한 압력에만 갈비뼈 촉지)</option>
+                <option value="9">9 — 병적 비만(전신 지방 침착, 복부 팽창)</option>
+              </select>
+              <span id="bcs-help" class="help-text">WSAVA 9점 척도 기준 — 정확한 판정은 동물병원에서 받는 것이 좋습니다</span>
+            </div>
+          </form>
+
+          <div id="result" class="result-card" aria-live="polite">
+            <span class="result-warning" style="display:none"></span>
+            <p class="result-label">목표체중 (예시: 12kg·BCS 7)</p>
+            <p class="result-main" id="r-main">10.0kg</p>
+            <p class="result-context" id="r-context">현재 12kg에서 2.0kg을 감량하는 목표입니다. 안전 속도(주당 0.5~2.0%)로는 9~34주 정도 걸립니다.</p>
+            <hr>
+            <div class="table-wrap">
+              <table>
+                <tbody>
+                  <tr><td>목표체중</td><td class="num" id="d-target">10.0kg</td></tr>
+                  <tr><td>감량해야 할 체중</td><td class="num" id="d-loss">2.0kg</td></tr>
+                  <tr class="total-row"><td>권장 감량 기간</td><td class="num" id="d-weeks">9~34주</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="result-assumption">가정: 목표체중 = 현재체중 × 100 / (100 + (BCS-5) × 10) · 안전 감량속도 주당 0.5~2.0%(PMC8093810 기준). 개체 건강 상태에 따라 실제 권장 속도는 다를 수 있으며, 이 결과는 참고용입니다.</p>
+            <div class="result-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="btn-share">결과 링크 복사</button>
+              <button type="button" class="btn btn-outline btn-sm" id="btn-copy">내역 복사</button>
+            </div>
+            <p class="print-meta">댕댕 노트 · https://__DOMAIN__/diet/ · WSAVA BCS 기준</p>
+          </div>
+          </div>
+        </section>
+
+        <nav class="related" aria-label="관련 계산기">
+          <h2>이어서 확인해보세요</h2>
+          <ul>
+            <li><a href="/"><strong>성견 체중 계산기</strong><span>성장기 강아지라면 다이어트 대신 성장 곡선을 확인하세요</span></a></li>
+            <li><a href="/senior-checkup/"><strong>노령견 진입시기 계산기</strong><span>체중 관리는 노령기 건강과도 직결됩니다</span></a></li>
+            <li><a href="/vaccination/"><strong>예방접종 스케줄 계산기</strong><span>병원 방문 시 체중도 함께 체크하세요</span></a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="container">
+        <section id="formula">
+          <h2>목표체중과 감량기간은 어떻게 계산하나요?</h2>
+          <p>BCS(Body Condition Score, 신체충실지수)는 강아지를 직접 만져보고 눈으로 살펴 체형을 1~9점으로 매기는 국제 표준 척도입니다. WSAVA(세계소동물수의사회)가 정의한 기준으로, 5점이 이상적인 체형이고 숫자가 낮을수록 마름, 높을수록 비만을 뜻합니다.</p>
+          <p>이 계산기는 PetMD가 소개한 공식을 씁니다. BCS가 5점보다 1점 높을 때마다 현재 체중이 이상 체중보다 약 10%씩 초과한다고 보고, 이를 역산해 목표체중을 구합니다. BCS 7점(이상보다 2점 높음)이라면 목표체중은 현재 체중 ÷ 1.2입니다. 12kg이면 10.0kg이 목표체중이 됩니다.</p>
+          <p>감량 속도는 너무 빠르면 근손실이나 간 지방증 같은 부작용 위험이 있습니다. 수의학 논문(PMC8093810)은 주당 체중의 0.5~2.0% 감량을 안전한 범위로 제시합니다. 12kg에서 2kg을 빼야 한다면, 빠른 쪽(주당 2.0%)으로는 약 9주, 느린 쪽(주당 0.5%)으로는 약 34주가 걸립니다.</p>
+          <p>비유하자면 사람의 다이어트와 비슷합니다. 체중의 1~2%를 빠르게 빼는 "속성 다이어트"보다, 천천히 습관을 바꾸며 감량하는 쪽이 요요 없이 오래갑니다. 강아지도 마찬가지로 급격한 사료량 감축보다는 점진적인 식단 조절과 운동량 증가를 함께 병행하는 것이 안전합니다.</p>
+          <p>다만 AAHA(미국동물병원협회) 계열 자료는 이보다 조금 더 보수적인 월 3~5%(주당 약 0.7~1.25%) 속도를 제시하기도 합니다. 두 기준 모두 참고하되, 실제 감량 계획은 반드시 담당 수의사와 상담해 개체 건강 상태에 맞게 조정하시기 바랍니다.</p>
+        </section>
+
+        <section id="faq">
+          <h2>자주 묻는 질문</h2>
+          <details>
+            <summary>BCS는 어떻게 확인하나요?</summary>
+            <div class="details-body"><p>갈비뼈를 손으로 눌러봤을 때 쉽게 만져지는지, 위에서 봤을 때 허리선이 잘록하게 들어가는지로 대략 가늠할 수 있습니다. 정확한 BCS는 동물병원에서 체형을 직접 만져보고 판정받는 것이 가장 정확합니다.</p></div>
+          </details>
+          <details>
+            <summary>빠르게 감량 상한과 천천히 감량 하한, 어느 쪽을 따라야 하나요?</summary>
+            <div class="details-body"><p>특별한 이유가 없다면 느린 쪽(제시된 기간 범위의 긴 쪽) 페이스를 권장합니다. 너무 빠른 감량은 근손실이나 간 지방증 같은 부작용 위험이 있어, 수의학 자료들도 보수적인 속도를 우선 권장합니다.</p></div>
+          </details>
+          <details>
+            <summary>목표체중에 도달했는데 다시 살이 찌면 어떻게 하나요?</summary>
+            <div class="details-body"><p>감량 후 유지기에는 사료량을 감량기보다 소폭 늘리되 정기적으로 체중을 재고 BCS를 확인하는 것이 중요합니다. 요요가 반복된다면 사료 종류나 간식 급여 습관을 동물병원과 함께 점검해 보세요.</p></div>
+          </details>
+        </section>
+
+        <section id="references">
+          <h2>참고 자료·출처</h2>
+          <p>이 계산기의 BCS 기준과 공식은 아래 자료를 근거로 합니다. 정확한 체형 판정과 다이어트 계획은 반드시 담당 수의사와 상담하시기 바랍니다.</p>
+          <ul>
+            <li><a href="https://wsava.org/wp-content/uploads/2020/01/Body-Condition-Score-Dog.pdf" target="_blank" rel="noopener">WSAVA(세계소동물수의사회) — Body Condition Score(Dog) 원문 PDF</a> — BCS 9점 척도 기준</li>
+            <li><a href="https://www.petmd.com/dog/care/how-calculate-your-dogs-healthy-weight" target="_blank" rel="noopener">PetMD — Calculating Your Dog's Healthy Weight</a> — BCS-목표체중 환산 공식</li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8093810/" target="_blank" rel="noopener">PMC8093810 — Evaluating the Potential Benefit of a Combined Weight Loss Program in Dogs and Their Owners</a> — 주당 0.5~2.0% 안전 감량속도</li>
+            <li><a href="https://www.petobesityprevention.org/step-weight-loss-calculator" target="_blank" rel="noopener">Association for Pet Obesity Prevention — Step Weight Loss Calculator</a> — 월 3~5% 대체 기준(보수적 참고치)</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="cols">
+      <div>
+        <h3>댕댕 노트</h3>
+        <p>강아지 성장·건강 관련 계산을 수의학 자료와 성장차트 기준으로 계산하고, 근거 출처와 함께 설명하는 사이트입니다.</p>
+        <p class="disclaimer">이 사이트의 모든 계산 결과는 참고용이며, 수의사의 진단·처방을 대체하지 않습니다. 반려견의 건강 상태가 걱정된다면 반드시 동물병원에 방문해 주세요.</p>
+      </div>
+      <div>
+        <h3>계산기</h3>
+        <ul>
+          <li><a href="/">성견 체중 계산기</a></li>
+          <li><a href="/vaccination/">예방접종 스케줄 계산기</a></li>
+          <li><a href="/diet/">다이어트 목표체중 계산기</a></li>
+          <li><a href="/senior-checkup/">노령견 진입시기 계산기</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>사이트 정보</h3>
+        <ul>
+          <li><a href="/about/">소개</a></li>
+          <li><a href="/contact/">문의</a></li>
+          <li><a href="/privacy/">개인정보처리방침</a></li>
+          <li><a href="/terms/">이용약관</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/rates.js" defer></script>
+  <script src="/assets/js/calc-core.js" defer></script>
+  <script src="/assets/js/calculator.js" defer></script>
+</body>
+</html>
